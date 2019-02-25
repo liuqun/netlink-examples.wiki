@@ -1,4 +1,5 @@
-Netlink socket 是一种Linux特有的socket，用于实现用户进程与内核进程之间通信的一种特殊的进程间通信方式(IPC) ，也是网络应用程序与内核通信的最常用的接口。
+# Netlink 简介
+Netlink socket 是一种 Linux 特有的套接字，用于实现用户进程与内核之间通信的一种特殊的进程间通信（IPC）方式，也是网络应用程序与内核通信的最常用的接口。
 # 对比其他三种 API（系统调用、ioctl 及 proc 文件系统 API）Netlink 套接字 API 具有哪些优点？
 - 为了使用 Netlink，用户仅需要在 include/linux/netlink.h 中增加一个新类型的 netlink 协议定义即可。
 比如 `#define NETLINK_MYTEST 17` 然后，内核和用户态应用就能即时通过 socket API 使用该 Netlink 协议类型进行数据交换。但系统调用需要增加新的系统调用；ioctl 则需要增加设备或文件， 那需要不少代码；proc文件系统则需要在 proc 下添加新的文件或目录，那将使本来就混乱的 proc 更加混乱。
