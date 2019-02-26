@@ -16,4 +16,5 @@ Netlink socket 是一种 Linux 特有的套接字，用于实现用户进程与�
 # 英文参考教程
 - Communicating between the kernel and user-space in Linux using Netlink Sockets: Source code reference
 作者 Pablo Neira Ayuso
-https://people.netfilter.org/pablo/netlink/netlink-libmnl-manual.pdf
+英文PDF教程 https://people.netfilter.org/pablo/netlink/netlink-libmnl-manual.pdf
+配套源码 https://github.com/liuqun/networking-kernel-practice
