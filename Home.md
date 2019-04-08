@@ -1,3 +1,7 @@
+最初的样例代码来自英文博客:
+- http://iijean.blogspot.com/2010/03/howto-get-list-of-network-interfaces-in.html
+- https://gist.github.com/cl4u2/5204374
+
 # Netlink 简介
 Netlink socket 是一种 Linux 特有的套接字，用于实现用户进程与内核之间通信的一种特殊的进程间通信（IPC）方式，也是网络应用程序与内核通信的最常用的接口。
 # 对比其他三种 API（系统调用、ioctl 及 proc 文件系统 API）Netlink 套接字 API 具有哪些优点？
